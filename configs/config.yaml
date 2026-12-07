@@ -1,0 +1,33 @@
+# Configuração do pipeline. Caminhos são relativos à raiz do projeto
+# (rode os comandos a partir da raiz). Ver docs/specs/project_spec.md.
+
+caminhos:
+  metadados: data/raw/ensaios.csv   # uma linha por ensaio
+  series: data/raw/series           # pasta com um CSV por ensaio
+  resultados: results               # tudo que o pipeline gera
+
+processamento:
+  curso_mm: 100.0        # curso nominal do cilindro
+  limiar_inicial: 0.05   # 5 % do curso marca o início do avanço
+  limiar_final: 0.95     # 95 % do curso marca o fim do avanço
+  min_amostras: 50       # ensaios com menos linhas são inválidos
+
+modelo:
+  semente: 42
+  fracao_treino: 0.70
+  fracao_validacao: 0.15
+  fracao_teste: 0.15
+  min_ensaios_modelo: 20
+  ridge:
+    alpha: 1.0
+  random_forest:
+    n_estimators: 200
+    max_depth: 6
+    min_samples_leaf: 2
+
+dados_sinteticos:
+  n_ensaios: 80
+  frequencia_hz: 500
+  duracao_s: 2.0
+  n_corrompidos: 6       # ensaios estragados de propósito para testar a validação
+  semente: 7

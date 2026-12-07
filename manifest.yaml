@@ -1,0 +1,38 @@
+# Manifesto de execução: o que é preciso e o que acontece ao rodar o projeto.
+projeto: ensaio-lab
+versao: 0.1.0
+trilha: Pesquisa (pipeline científico para dados experimentais)
+
+ambiente:
+  sistema: Ubuntu (WSL2)
+  python: "3.14"
+  ambiente_virtual: .venv
+  dependencias: requirements.txt
+  configuracao: configs/config.yaml
+
+etapas:
+  - nome: preparar_ambiente
+    comando: make venv
+  - nome: gerar_dados_sinteticos
+    comando: make data
+    saida: [data/raw/ensaios.csv, data/raw/series/]
+    observacao: pular se houver dados reais em data/raw/
+  - nome: verificar
+    comando: make check
+    descricao: ruff check + pytest (dados sintéticos em pasta temporária)
+  - nome: executar_pipeline
+    comando: make run
+    entrada: [configs/config.yaml, data/raw/ensaios.csv, data/raw/series/]
+    saida:
+      - results/metricas_ensaios.csv
+      - results/erros.csv
+      - results/modelo_metricas.json
+      - results/figuras/ensaio_exemplo.png
+      - results/figuras/tempo_vs_pressao.png
+      - results/figuras/previsto_vs_real.png
+      - results/relatorio.md
+
+reprodutibilidade:
+  semente_modelo: 42
+  semente_dados_sinteticos: 7
+  versoes_fixadas: true
