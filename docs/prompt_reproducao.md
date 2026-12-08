@@ -118,8 +118,6 @@ Testes (pytest, apenas dados sintéticos em tmp_path):
 - poucos ensaios pulam o treino; config inexistente/incompleto; CLI retorna 1 sem config.
 
 Documentação:
-- docs/specs/project_spec.md com contexto, objetivo, entradas, processamento, saídas,
-  casos de erro, critérios de aceite e fora do escopo;
 - AGENTS.md com as seções Project Overview, Non-Negotiable Rules,
   Protected Files/Directories, Development Workflow, Commands, Testing Expectations,
   Documentation Expectations;
@@ -133,7 +131,6 @@ Documentação:
 Escreva tudo (código, nomes, mensagens e documentação) em português.
 
 ## Restrições
-- Escreva a spec antes do código e siga-a.
 - Funções de cálculo e validação devem ser puras; I/O só em io.py e report.py.
 - Nenhum caminho absoluto; tudo vem do config, relativo à raiz do projeto.
 - Não invente dados reais; todo dado de exemplo vem do gerador e é declarado sintético.
