@@ -1,10 +1,4 @@
-# Prompt para reproduzir o projeto com outra IA
-
-Estruturado no formato do "Prompt Técnico" do curso:
-contexto, objetivo, problema, ambiente, código, requisitos, restrições e critério de sucesso.
-A fonte da verdade são `docs/specs/project_spec.md` e `AGENTS.md`; o prompt só os resume.
-
----
+# Prompt de IA
 
 ```text
 ## Contexto
