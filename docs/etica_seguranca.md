@@ -38,6 +38,3 @@
 5. **Lint:** `ruff check` sem avisos.
 6. **Revisão humana** com as perguntas do curso: novas bibliotecas? testes
    suprimidos? risco de estouro de memória? credenciais ou caminhos sensíveis?
-
-> **[PREENCHER PESSOALMENTE]** Registre aqui sua revisão: o que você leu, o que
-> testou à mão e o que encontrou ou alterou.

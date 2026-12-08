@@ -2,8 +2,7 @@
 
 Estruturado no formato do "Prompt Técnico" do curso:
 contexto, objetivo, problema, ambiente, código, requisitos, restrições e critério de sucesso.
-Para o resultado ficar o mais próximo possível, **anexe junto** `docs/specs/project_spec.md`
-e `AGENTS.md`. A spec é a fonte da verdade; o prompt só a resume.
+A fonte da verdade são `docs/specs/project_spec.md` e `AGENTS.md`; o prompt só os resume.
 
 ---
 
@@ -134,7 +133,7 @@ Documentação:
   O que não fazer;
 - abordagem_ia.md (IA como ferramenta × componente, com base de dados, hiperparâmetros,
   partições, resultados e limites) e etica_seguranca.md (LGPD, transparência, limites,
-  validação do código gerado), cada um com um trecho [PREENCHER PESSOALMENTE];
+  validação do código gerado);
 - README.md com problema, estrutura, como rodar com e sem make, uso de dados reais,
   saídas, tabela de parâmetros, testes e links para os docs.
 Escreva tudo (código, nomes, mensagens e documentação) em português.
