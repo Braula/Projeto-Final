@@ -14,8 +14,7 @@ por `AGENTS.md` e guiado por `docs/specs/project_spec.md`.
 | Geração de testes | Casos de borda: NaN, coluna ausente, divisão por zero, arquivo ausente, poucos dados. | Cada teste foi conferido para garantir que falha se a regra for removida. |
 | Diagnóstico | Correção dos avisos do `ruff`. | `make check` limpo. |
 
-> **[PREENCHER PESSOALMENTE]** Descreva aqui, com suas palavras, o que você
-> pediu à IA, o que precisou corrigir e o que você mudou depois de revisar.
+
 
 ## 2. IA como componente da solução (aprendizado de máquina)
 
@@ -39,7 +38,7 @@ O pipeline treina um modelo de regressão que prevê o **tempo de avanço** do c
 |---|---|---|
 | Linha de base (média) | 0,0623 | −0,04 |
 | Ridge | 0,0223 | 0,88 |
-| **Random Forest (escolhido)** | **0,0137** | **0,94** |
+| **Random Forest ** | **0,0137** | **0,94** |
 
 No teste, o Random Forest teve MAE = 0,0227 s e R² = 0,85, contra MAE = 0,0687 s
 da linha de base. O modelo erra, em média, cerca de 3× menos que "chutar a média".

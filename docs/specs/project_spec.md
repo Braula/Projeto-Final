@@ -1,8 +1,6 @@
 # Especificação do Projeto — Pipeline de Análise de Ensaios de Bancada
 
-> Spec-Driven Development: este arquivo foi escrito **antes** do código e é a
-> referência para o desenvolvimento humano e para o agente de IA.
-> Toda mudança de comportamento começa aqui.
+
 
 ## 1. Contexto e problema
 

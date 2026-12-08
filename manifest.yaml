@@ -1,7 +1,7 @@
 # Manifesto de execução: o que é preciso e o que acontece ao rodar o projeto.
 projeto: ensaio-lab
 versao: 0.1.0
-trilha: Pesquisa (pipeline científico para dados experimentais)
+trilha: Pesquisa 
 
 ambiente:
   sistema: Ubuntu (WSL2)
